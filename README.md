@@ -44,7 +44,8 @@ YTPuller reads public YouTube videos and gives your assistant:
 - **Details**: title, description, tags, chapters and view counts
 - **Most Replayed heat map**: the parts viewers watch again
 - **Thumbnails**, in every size
-- **Channels and playlists**: the videos of a channel, or a whole playlist at once
+- **Playlists**: many videos in one request, up to a set maximum
+- **Channels**: a channel's latest or most viewed videos
 
 ## Without an assistant
 
